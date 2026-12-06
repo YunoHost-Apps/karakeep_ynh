@@ -7,7 +7,7 @@ name = "Karakeep"
 description.en = "Bookmark-everything app (links, notes and images)"
 description.fr = "Gestionnaire de favoris (liens, notes et images)"
 
-version = "0.34.1~ynh1"
+version = "0.36.0~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -44,14 +44,14 @@ ram.runtime = "800M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/karakeep-app/karakeep/archive/refs/tags/v0.34.1.tar.gz"
-    sha256 = "321ebd86526af49ba106c78016262b0558cb3929e649a5e737b90e0b6513750f"
+    url = "https://github.com/karakeep-app/karakeep/archive/refs/tags/v0.36.0.tar.gz"
+    sha256 = "01bccdc26423be759a0ca501057098b003b4e40030f054e75c80a5fa072a5562"
 
     autoupdate.strategy = "latest_github_release"
 
     [resources.sources.dlp]
-    url = "https://github.com/karakeep-app/karakeep/archive/refs/tags/v0.34.1.tar.gz"
-    sha256 = "321ebd86526af49ba106c78016262b0558cb3929e649a5e737b90e0b6513750f"
+    url = "https://github.com/karakeep-app/karakeep/archive/refs/tags/v0.36.0.tar.gz"
+    sha256 = "01bccdc26423be759a0ca501057098b003b4e40030f054e75c80a5fa072a5562"
     in_subdir = false
     extract = false
     rename = "yt-dlp"
@@ -59,8 +59,8 @@ ram.runtime = "800M"
     autoupdate.strategy = "latest_github_release"
 
     [resources.sources.monolith]
-    url = "https://github.com/karakeep-app/karakeep/archive/refs/tags/v0.34.1.tar.gz"
-    sha256 = "321ebd86526af49ba106c78016262b0558cb3929e649a5e737b90e0b6513750f"
+    url = "https://github.com/karakeep-app/karakeep/archive/refs/tags/v0.36.0.tar.gz"
+    sha256 = "01bccdc26423be759a0ca501057098b003b4e40030f054e75c80a5fa072a5562"
     in_subdir = false
     extract = false
     rename = "monolith"
